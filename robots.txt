@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://avtoralex.github.io/kartochki-landing/sitemap.xml
